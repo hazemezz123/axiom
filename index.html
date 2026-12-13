@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Axiom &mdash; Robotics &amp; Artificial Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ==================== home: p1/axiom-homepage ==================== -->
+<div class="m-home">
+    <header class="navbar">
+        <a class="logo" href="#home" aria-label="Axiom home">
+            <span class="logo-mark"><svg width="34" height="25" viewBox="0 0 30 22" fill="currentColor" aria-hidden="true"><path d="M0 22 11 0h6L6 22Z"></path><path d="M13 22 21 5l3 6-5 11Z"></path><path d="M22 22 17 12l3-6 10 16Z"></path></svg></span>
+            <span>AXIOM</span>
+        </a>
+
+        <nav class="nav-links" id="navigation">
+            <a href="#solutions">Solutions</a>
+            <a href="#robotics">Robotics</a>
+            <a href="#technology">Technology</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navigation">
+            <span></span>
+        </button>
+
+        <a class="project-button" href="mailto:hello@axiom.example">
+            Start a project <span>↗</span>
+        </a>
+    </header>
+
+    <main id="home">
+        <section class="hero" id="top">
+            <div class="hero-image" id="heroImage"></div>
+            <div class="dark-overlay"></div>
+
+            <div class="hero-content">
+                <p class="eyebrow"><span></span> ROBOTICS &amp; ARTIFICIAL INTELLIGENCE</p>
+                <h1>Intelligence.<br>Engineered<span>.</span></h1>
+                <p class="description">
+                    We build intelligent robots and automation systems<br class="desktop-break">
+                    for the physical world.
+                </p>
+
+                <div class="hero-buttons">
+                    <a class="primary-button" href="#solutions">Explore solutions <span>↗</span></a>
+                    <a class="secondary-button" href="#robotics">Our robotics <span>↓</span></a>
+                </div>
+            </div>
+
+            <div class="robot-label">
+                <span class="figure-number">FIG. 01</span>
+                <span class="figure-name">HUMANOID ROBOTICS</span>
+                <span class="label-line"></span>
+                <span class="label-dot"></span>
+            </div>
+
+            <div class="bottom-left">
+                <span class="down-arrow">↓</span>
+                <span>SCROLL TO EXPLORE</span>
+            </div>
+
+            <div class="slider-controls">
+                <span class="current-slide" id="currentSlide">01</span>
+                <span class="progress-line"><span id="progressLine"></span></span>
+                <span class="total-slides">03</span>
+                <button id="previousButton" aria-label="Previous slide">←</button>
+                <button id="nextButton" aria-label="Next slide">→</button>
+            </div>
+        </section>
+
+    </main>
+
+    
+</div>
+
+
+<!-- ==================== about: p9/Eslam (2) ==================== -->
+<div class="m-about" id="about">
+    <section class="about-section">
+      <span class="eyebrow">ABOUT AXIOM</span>
+
+      <h2 class="main-head">
+        We bring mechanics, electronics
+        <br />
+        and AI together <span class="highlight">in one machine.</span>
+      </h2>
+
+      <img class="image" src="images/image.jpeg" alt="robot joint" />
+          <div class="lightbox" id="lightbox"><img alt="" /></div>
+      
+
+      <p class="paragraph">
+        A robot has to sense a change, decide what to do
+        and move with precision. We design the hardware
+        and software together, from the first joint to the
+        control loop.
+      </p>
+    </section>
+  
+</div>
+
+<!-- ==================== caps: p6 ==================== -->
+<div class="m-caps" id="solutions">
+    <main class="container">
+        <div class="small-title">
+            <span></span>
+            <p>SOLUTIONS</p>
+        </div>
+
+        <h1>Engineering capabilities</h1>
+
+        <section class="cards">
+            <div class="card robotics">
+                <span class="number">/ 01</span>
+                <div class="card-text">
+                    <h2>Robotics engineering</h2>
+                    <p>Mechanisms, actuators and controls built around the task.</p>
+                </div>
+            </div>
+
+            <div class="card ai">
+                <span class="number">/ 02</span>
+                <div class="ai-art">
+                    <div class="ring ring-one"></div>
+                    <div class="ring ring-two"></div>
+                    <div class="ring ring-three"></div>
+                    <div class="ai-center"></div>
+                </div>
+                <div class="card-text">
+                    <h2>Artificial<br>intelligence</h2>
+                    <p>Models that turn sensor signals into decisions.</p>
+                </div>
+            </div>
+
+            <div class="card vision">
+                <span class="number">/ 03</span>
+                <div class="card-text">
+                    <h2>Computer vision</h2>
+                    <p>Detection, pose estimation and visual inspection.</p>
+                </div>
+            </div>
+
+            <div class="card automation">
+                <span class="number">/ 04</span>
+                <div class="card-text">
+                    <h2>Industrial automation</h2>
+                    <p>Workcells that connect machines to existing lines.</p>
+                </div>
+            </div>
+
+            <div class="card autonomous">
+                <span class="number">/ 05</span>
+                <div class="card-text">
+                    <h2>Autonomous systems</h2>
+                    <p>Localization and route planning in changing spaces.</p>
+                </div>
+            </div>
+
+            <div class="card custom">
+                <span class="number">/ 06</span>
+                <div class="card-text">
+                    <h2>Custom<br>engineering</h2>
+                    <p>Purpose-built tooling, electronics and software.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+</div>
+
+<!-- ==================== motion: p5/Ahmed(4) ==================== -->
+<div class="m-motion" id="robotics">
+  <section class="robotics">
+    <div class="container">
+
+      <!-- الجزء الشمال: العنوان والقائمة -->
+      <div class="left">
+        <p class="label">ROBOTICS</p>
+        <h2 class="title">In motion</h2>
+
+        <ul class="list">
+          <li class="item active">
+            <span class="num">01</span>
+            <span class="name">Humanoid robotics</span>
+            <span class="arrow">→</span>
+          </li>
+          <li class="item">
+            <span class="num">02</span>
+            <span class="name">Industrial arms</span>
+            <span class="arrow">→</span>
+          </li>
+          <li class="item">
+            <span class="num">03</span>
+            <span class="name">Mobile robots</span>
+            <span class="arrow">→</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- الجزء اليمين: الصورة -->
+      <div class="card">
+        <!-- التلات صور فوق بعض، والصورة اللي عليها show هي اللي بتظهر -->
+        <img class="photo show" src="images/humanoid.jpg" alt="Humanoid robot">
+        <img class="photo" src="images/industrial.jpg" alt="Industrial arm">
+        <img class="photo" src="images/mobile.jpg" alt="Mobile robot">
+
+        <div class="caption">
+          <p class="fig" id="fig">FIG. 01 / ARTICULATED JOINTS</p>
+          <p class="text" id="text">A human-shaped platform can reach tools and work surfaces designed around the human body.</p>
+        </div>
+      </div>
+</div>
+
+    </div>
+  </section>
+
+  
+</div>
+
+<!-- ==================== sees: p8/machine-sees ==================== -->
+<div class="m-sees" id="technology">
+<section>
+  <small>CORE TECHNOLOGY</small>
+  <h2>How a machine sees</h2>
+
+  <div class="compare">
+    <img src="images/spatial-map.jpg" alt="Spatial map">
+    <img src="images/camera-view.jpg" alt="Camera view" id="camera">
+    <span class="label-camera">Camera view</span>
+    <span class="label-map">Spatial map</span>
+    <div class="line"></div>
+    <input type="range" min="0" max="100" value="50" id="slider">
+  </div>
+
+  <div class="columns">
+    <div>
+      <h3>Perception</h3>
+      <p>Cameras and depth sensors locate objects and map the space around the machine.</p>
+    </div>
+    <div>
+      <h3>Decision-making</h3>
+      <p>Planning software selects the next action using the task, the map and the machine's limits.</p>
+    </div>
+    <div>
+      <h3>Motion control</h3>
+      <p>Controllers drive each joint and use encoder feedback to correct its movement.</p>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ==================== field: p7/Youssef6 ==================== -->
+<div class="m-field">
+  <section class="field">
+
+    <!-- العنوان الصغير فوق -->
+    <p class="label"><span class="line"></span> POTENTIAL APPLICATIONS</p>
+
+    <!-- العنوان الكبير -->
+    <h2 class="title">In the field</h2>
+
+    <!-- التابات (٣ بس) -->
+    <div class="tabs">
+      <button class="tab active" data-index="0">Manufacturing</button>
+      <button class="tab" data-index="1">Logistics</button>
+      <button class="tab" data-index="2">Research</button>
+      <button class="tab" data-index="3">Healthcare</button>
+      <button class="tab" data-index="4">Education</button>
+      <button class="tab" data-index="5">Industrial operations</button>
+    </div>
+
+    <!-- الصورة + الجملة -->
+    <div class="card" id="card" style="background-image: linear-gradient(to top, rgba(0,0,0,0.5), transparent), url(images/manufacturing.jpg);">
+      <p class="caption" id="caption">Check part alignment before assembly.</p>
+    </div>
+
+  </section>
+
+  
+</div>
+
+<!-- ==================== process: p2/web project ==================== -->
+<div class="m-process">
+  <section class="process">
+    <header class="intro">
+      <p class="eyebrow">Engineering process</p>
+      <h2>From idea<br>to operation</h2>
+    </header>
+
+    <div class="accordion">
+      <div class="item is-open">
+        <h3>
+          <button class="trigger" type="button" id="tab-1" aria-expanded="true" aria-controls="panel-1">
+            <span class="num">01</span>
+            <span class="title">Discover</span>
+            <span class="icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="panel" id="panel-1" role="region" aria-labelledby="tab-1">
+          <div class="panel-inner"><p>Observe the task on site. Define constraints and agree on how to measure success.</p></div>
+        </div>
+      </div>
+
+      <div class="item">
+        <h3>
+          <button class="trigger" type="button" id="tab-2" aria-expanded="false" aria-controls="panel-2">
+            <span class="num">02</span>
+            <span class="title">Design</span>
+            <span class="icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="panel" id="panel-2" role="region" aria-labelledby="tab-2">
+          <div class="panel-inner"><p>Map the workflow and choose the mechanisms, sensors and control architecture.</p></div>
+        </div>
+      </div>
+
+      <div class="item">
+        <h3>
+          <button class="trigger" type="button" id="tab-3" aria-expanded="false" aria-controls="panel-3">
+            <span class="num">03</span>
+            <span class="title">Engineer</span>
+            <span class="icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="panel" id="panel-3" role="region" aria-labelledby="tab-3">
+          <div class="panel-inner"><p>Develop the electronics, mechanical assemblies and software as one system.</p></div>
+        </div>
+      </div>
+
+      <div class="item">
+        <h3>
+          <button class="trigger" type="button" id="tab-4" aria-expanded="false" aria-controls="panel-4">
+            <span class="num">04</span>
+            <span class="title">Prototype</span>
+            <span class="icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="panel" id="panel-4" role="region" aria-labelledby="tab-4">
+          <div class="panel-inner"><p>Test the riskiest assumptions with representative parts and real operating conditions.</p></div>
+        </div>
+      </div>
+
+      <div class="item">
+        <h3>
+          <button class="trigger" type="button" id="tab-5" aria-expanded="false" aria-controls="panel-5">
+            <span class="num">05</span>
+            <span class="title">Integrate</span>
+            <span class="icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="panel" id="panel-5" role="region" aria-labelledby="tab-5">
+          <div class="panel-inner"><p>Connect the machine to existing equipment and validate the workflow with operators.</p></div>
+        </div>
+      </div>
+
+      <div class="item">
+        <h3>
+          <button class="trigger" type="button" id="tab-6" aria-expanded="false" aria-controls="panel-6">
+            <span class="num">06</span>
+            <span class="title">Refine</span>
+            <span class="icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="panel" id="panel-6" role="region" aria-labelledby="tab-6">
+          <div class="panel-inner"><p>Review operating data, tune motion and document the changes for the team.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+</div>
+
+
+<!-- ==================== brief: p10/section-9 mariem abdelhak ==================== -->
+<div class="m-hero" id="brief">
+<section class="brief-band" aria-labelledby="hero-title">
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow">Project brief</p>
+      <h1 class="hero__title" id="hero-title">
+        Let’s<br>engineer<br><span class="hero__title-last">what’s next.</span>
+      </h1>
+      <p class="hero__lead">
+        Share your operational environment, payload constraints, or autonomy goals.
+        Prepare a structured brief to send directly via your mail client or copy for
+        internal review.
+      </p>
+      <div class="hero__desk">
+        <p class="hero__desk-label">Direct engineering desk</p>
+        <a class="hero__desk-mail" href="mailto:engineering@kova-robotics.example">
+          engineering@kova-robotics.example
+        </a>
+      </div>
+    </div>
+
+    <div class="brief-card">
+      <p class="brief-card__eyebrow">Project brief composer</p>
+      <p class="brief-card__note">
+        Prepares a structured email or clipboard brief — no unverified form submission.
+      </p>
+
+      <form class="brief-form" id="briefForm" novalidate>
+        <div class="brief-form__row">
+          <div class="field">
+            <label class="field__label" for="name">Name <span class="field__req">*</span></label>
+            <input class="field__input" id="name" name="name" placeholder="Dr. Elena Vance" required type="text">
+          </div>
+          <div class="field">
+            <label class="field__label" for="organization">Organization</label>
+            <input class="field__input" id="organization" name="organization" placeholder="Industrial Systems GmbH" type="text">
+          </div>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="discipline">Primary discipline</label>
+          <select class="field__input field__select" id="discipline" name="discipline">
+            <option value="Robotics Engineering">Robotics Engineering</option>
+            <option value="Autonomy &amp; Perception">Autonomy &amp; Perception</option>
+            <option value="Embedded Systems">Embedded Systems</option>
+            <option value="Payload Integration">Payload Integration</option>
+            <option value="Operations &amp; Throughput">Operations &amp; Throughput</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="scope">
+            Operational scope &amp; constraints <span class="field__req">*</span>
+          </label>
+          <textarea class="field__input field__textarea" id="scope" name="scope" placeholder="Describe target payload, workspace geometry, sensing requirements, or throughput objectives." required rows="4"></textarea>
+        </div>
+
+        <div class="brief-form__actions">
+          <button class="btn btn--primary" type="submit">
+            <svg aria-hidden="true" class="btn__icon" viewBox="0 0 24 24">
+              <path d="M3 6.5h18v11H3z" fill="none" stroke="currentColor" stroke-width="1.6"></path>
+              <path d="M3.5 7l8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="1.6"></path>
+            </svg>
+            Open in Mail Client
+          </button>
+          <button class="btn btn--ghost" id="copyBtn" type="button">
+            <svg aria-hidden="true" class="btn__icon" viewBox="0 0 24 24">
+              <rect fill="none" height="11" rx="1.6" stroke="currentColor" stroke-width="1.6" width="11" x="8.5" y="8.5"></rect>
+              <path d="M15.5 5.5h-11v11" fill="none" stroke="currentColor" stroke-width="1.6"></path>
+            </svg>
+            <span id="copyBtnLabel">Copy Structured Brief</span>
+          </button>
+        </div>
+
+        <p aria-live="polite" class="brief-form__status" id="status" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ==================== axiom: p4/axiom ==================== -->
+<div class="m-axiom" id="contact">
+<header class="hero" id="top">
+  <div class="art" id="art" aria-hidden="true">
+    <img src="images/hand-1600.webp" width="1600" height="683" alt="" fetchpriority="high">
+  </div>
+
+  <div class="wrap">
+    <p class="eyebrow reveal">Contact</p>
+    <h1 class="reveal">Let’s engineer<br>what’s next<span class="dot">.</span></h1>
+    <a class="btn reveal" href="mailto:hello@axiom.example">
+      Start a project
+      <svg width="11" height="11" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M2 10 10 2M4 2h6v6"/></svg>
+    </a>
+  </div>
+</header>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <a class="logo" href="#top" aria-label="Axiom home">
+        <svg width="30" height="22" viewBox="0 0 30 22" fill="#fff"><path d="M0 22 11 0h6L6 22Z"/><path d="M13 22 21 5l3 6-5 11Z"/><path d="M22 22 17 12l3-6 10 16Z"/></svg>
+        AXIOM
+      </a>
+      <nav aria-label="Footer">
+        <a href="#solutions">Solutions</a>
+        <a href="#robotics">Robotics</a>
+        <a href="#technology">Technology</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="top" href="#top" aria-label="Back to top">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#fff" stroke-width="1.2"><path d="M6 11V1M2 5l4-4 4 4"/></svg>
+      </a>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Axiom</span>
+      <span>Concept imagery generated with AI</span>
+    </div>
+  </div>
+</footer>
+</div>
+
+<script src="script.js"></script>
+<script src="motion.js"></script>
+</body>
+</html>
